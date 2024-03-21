@@ -1,2 +1,3 @@
 Welcome to the adopseWEB wiki!
 * [TEAM](TEAM)
+[FUNCTIONAL REQUIREMENTS](https://docs.google.com/spreadsheets/d/1DA_aLVsmpUR_lMjvIH0oUEYLvfcCvG6j37yzm9O4z5w/edit?usp=sharing)
