@@ -1,3 +1,3 @@
 Welcome to the adopseWEB wiki!
 * [TEAM](TEAM)
-* [FUNCTIONAL REQUIREMENTS](Functional Requirements)
+* [FUNCTIONAL REQUIREMENTS](https://github.com/fotis-alexiou/adopseWEB/wiki/Functional-Requirements)
