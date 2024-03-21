@@ -1,2 +1,2 @@
 Welcome to the adopseWEB wiki!
-[TEAM](TEAM)
+* [TEAM](TEAM)
