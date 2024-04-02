@@ -3,3 +3,4 @@ Welcome to the adopseWEB wiki!
 * [FUNCTIONAL REQUIREMENTS](https://github.com/fotis-alexiou/adopseWEB/wiki/Functional-Requirements)
 * [PROJECT MANAGEMENT](https://github.com/fotis-alexiou/adopseWEB/wiki/PROJECT-MANAGEMENT)
 * [WEBSITE LINK](https://github.com/fotis-alexiou/adopseWEB/wiki/WEBSITE)
+* [DESIGN IN FIGMA] (https://github.com/fotis-alexiou/adopseWEB/wiki/DESIGN-IN-FIGMA)
