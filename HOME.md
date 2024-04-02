@@ -4,3 +4,4 @@ Welcome to the adopseWEB wiki!
 * [PROJECT MANAGEMENT](https://github.com/fotis-alexiou/adopseWEB/wiki/PROJECT-MANAGEMENT)
 * [WEBSITE LINK](https://github.com/fotis-alexiou/adopseWEB/wiki/WEBSITE)
 * [DESIGN IN FIGMA](https://github.com/fotis-alexiou/adopseWEB/wiki/DESIGN-IN-FIGMA)
+* [ER DIAGRAM](https://github.com/fotis-alexiou/adopseWEB/wiki/ER-DIAGRAM)
