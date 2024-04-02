@@ -7,3 +7,4 @@
 * ΜΠΕΣΙΡΗΣ ΧΡΗΣΤΟΣ | cb.varadero@gmail.com | Developer
 * Γκενάρντο | giannislapusi@gmail.com | Developer
 * Πλιάκης Δημήτριος | pdimis01@gmail.com | Developer
+* Μαργαρίτα Ηλιοπούλου | margarita.iliopoulou@hotmail.com | Developer/Backend
