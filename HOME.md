@@ -5,4 +5,4 @@ Welcome to the adopseWEB wiki!
 * [WEBSITE LINK](https://github.com/fotis-alexiou/adopseWEB/wiki/WEBSITE)
 * [DESIGN IN FIGMA](https://github.com/fotis-alexiou/adopseWEB/wiki/DESIGN-IN-FIGMA)
 * [ER DIAGRAM](https://github.com/fotis-alexiou/adopseWEB/wiki/ER-DIAGRAM)
-* [WEBSITE HOST] (https://www.mvps.net/login.php)
+* [WEBSITE HOST](https://www.mvps.net/login.php)
