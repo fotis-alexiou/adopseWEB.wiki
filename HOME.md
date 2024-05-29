@@ -8,3 +8,4 @@ Welcome to the adopseWEB wiki!
 * [STAGES OF THE IMPLEMENTATION PROCESS](https://github.com/fotis-alexiou/adopseWEB/wiki/Stages-of-the-Implementation-Process)
 * [WEBSITE HOST](https://www.mvps.net/login.php)
 * [HOW TO RUN THE PROJECT LOCAL](https://github.com/fotis-alexiou/adopseWEB/wiki/How-to-run-the-project-local)
+* [WEB EXECUTIVE SUMMARY](https://drive.google.com/file/d/1XHyJx8iaym8tGUJ5g_tCWyEJiPcWPC33/view?usp=sharing)
