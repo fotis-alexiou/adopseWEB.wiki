@@ -4,7 +4,7 @@
 * Αναστάσιος Καραμανιάν | anastasiskaramanian@gmail.com | Developer
 * Ιωάννης Μαλακόζης | malakozis1809@gmail.com | Developer
 * Σαρακενίδης Νικόλαος | sarakenidisn@gmail.com | Developer
-* ΜΠΕΣΙΡΗΣ ΧΡΗΣΤΟΣ | cb.varadero@gmail.com | Developer
+* Μπεσίρης Χρήστος | cb.varadero@gmail.com | Developer
 * Γκενάρντο | giannislapusi@gmail.com | Developer
 * Πλιάκης Δημήτριος | pdimis01@gmail.com | Developer
 * Μαργαρίτα Ηλιοπούλου | margarita.iliopoulou@hotmail.com | Developer/Backend
