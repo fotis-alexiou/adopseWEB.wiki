@@ -6,3 +6,4 @@ Welcome to the adopseWEB wiki!
 * [DESIGN IN FIGMA](https://github.com/fotis-alexiou/adopseWEB/wiki/DESIGN-IN-FIGMA)
 * [ER DIAGRAM](https://github.com/fotis-alexiou/adopseWEB/wiki/ER-DIAGRAM)
 * [WEBSITE HOST](https://www.mvps.net/login.php)
+* [HOW TO RUN THE PROJECT LOCAL](https://github.com/fotis-alexiou/adopseWEB/wiki/How-to-run-the-project-local)
